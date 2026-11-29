@@ -1,10 +1,9 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title> Blog page Title</title>
-    </head>
-    <body>
-        <h1> Welcome to my Blog page</h1>
-        <p> This is the Blog page for my Django project.</p>
-    </body>
-</html>
+{% extends "base.html" %}
+
+{% block title %} Blog Post {% endblock %}
+
+{% block content %}
+
+<h1>Blog Posts</h1>
+<p> Here are the Latest Blog posts:</p>
+{% endblock %}
